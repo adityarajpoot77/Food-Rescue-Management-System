@@ -200,3 +200,9 @@ You can verify your MongoDB connection and see active collections at any time by
 
 **Q3: How are passwords stored securely?**
 > Passwords are never stored in plaintext. They are hashed using Django's standard PBKDF2 algorithm with a SHA-256 hash and a unique salt per user before insertion into MongoDB.
+
+---
+
+## 👥 Contributors
+- **Aditya Rajpoot** ([@adityarajpoot77](https://github.com/adityarajpoot77))
+- [@akshatjoshi1415](https://github.com/akshatjoshi1415)
